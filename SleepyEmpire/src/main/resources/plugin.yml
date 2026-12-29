@@ -1,0 +1,121 @@
+name: SleepyEmpire
+version: '1.0.0'
+main: me.sleepyempire.Main
+api-version: '26.3'
+commands:
+  spawn:
+    description: SleepyEmpire /spawn
+  sethome:
+    description: SleepyEmpire /sethome
+  home:
+    description: SleepyEmpire /home
+  delhome:
+    description: SleepyEmpire /delhome
+  homes:
+    description: SleepyEmpire /homes
+  warp:
+    description: SleepyEmpire /warp
+  warps:
+    description: SleepyEmpire /warps
+  tpa:
+    description: SleepyEmpire /tpa
+  tpahere:
+    description: SleepyEmpire /tpahere
+  tpaccept:
+    aliases: ['tpyes']
+    description: SleepyEmpire /tpaccept
+  tpdeny:
+    aliases: ['tpno']
+    description: SleepyEmpire /tpdeny
+  tpacancel:
+    description: SleepyEmpire /tpacancel
+  tptoggle:
+    description: SleepyEmpire /tptoggle
+  back:
+    description: SleepyEmpire /back
+  rtp:
+    aliases: ['wild']
+    description: SleepyEmpire /rtp
+  balance:
+    aliases: ['bal', 'money']
+    description: SleepyEmpire /balance
+  pay:
+    description: SleepyEmpire /pay
+  baltop:
+    description: SleepyEmpire /baltop
+  sell:
+    description: SleepyEmpire /sell
+  shop:
+    description: SleepyEmpire /shop
+  ah:
+    description: SleepyEmpire /ah
+  daily:
+    description: SleepyEmpire /daily
+  kit:
+    description: SleepyEmpire /kit
+  msg:
+    aliases: ['tell', 'w']
+    description: SleepyEmpire /msg
+  reply:
+    aliases: ['r']
+    description: SleepyEmpire /reply
+  craft:
+    aliases: ['wb']
+    description: SleepyEmpire /craft
+  enderchest:
+    aliases: ['ec']
+    description: SleepyEmpire /enderchest
+  trash:
+    description: SleepyEmpire /trash
+  hat:
+    description: SleepyEmpire /hat
+  ping:
+    description: SleepyEmpire /ping
+  afk:
+    description: SleepyEmpire /afk
+  rules:
+    description: SleepyEmpire /rules
+  help:
+    aliases: ['se', 'sehelp']
+    description: SleepyEmpire /help
+  setspawn:
+    permission: empire.admin
+  setwarp:
+    permission: empire.admin
+  delwarp:
+    permission: empire.admin
+  eco:
+    permission: empire.admin
+  crate:
+    permission: empire.admin
+  fly:
+    permission: empire.admin
+  heal:
+    permission: empire.admin
+  feed:
+    permission: empire.admin
+  god:
+    permission: empire.admin
+  gm:
+    permission: empire.admin
+  speed:
+    permission: empire.admin
+  repair:
+    permission: empire.admin
+  invsee:
+    permission: empire.admin
+  day:
+    permission: empire.admin
+  night:
+    permission: empire.admin
+  sun:
+    permission: empire.admin
+  broadcast:
+    permission: empire.admin
+  clearchat:
+    permission: empire.admin
+  sereload:
+    permission: empire.admin
+permissions:
+  empire.admin:
+    default: op

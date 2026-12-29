@@ -1,0 +1,47 @@
+# Colors use & codes and &#RRGGBB. Edit, then run /sereload
+brand: "SleepyEmpire"
+glow-from: "#00F5FF"
+glow-to: "#FF00E6"
+motd: "&7Survival &8| &fTPA &8• &fRTP &8• &fCrates &8• &fAH"
+join-message: "&8[&a+&8] &f%player%"
+quit-message: "&8[&c-&8] &f%player%"
+chat-format: "&7%player% &8» &f%message%"
+rules:
+  - "&fNo hacking or x-ray"
+  - "&fNo griefing near spawn"
+  - "&fBe respectful"
+teleport: { warmup-seconds: 3, tpa-expire-seconds: 60 }
+rtp: { world: "world", min: 500, max: 5000, cooldown-seconds: 60 }
+homes: { default: 3, admin: 20 }
+spawn-protection-radius: 40
+economy: { start: 500, symbol: "$", daily: 250 }
+sell-prices: { COBBLESTONE: 1, COAL: 5, IRON_INGOT: 12, GOLD_INGOT: 18, DIAMOND: 100, EMERALD: 60, WHEAT: 3, SUGAR_CANE: 3, NETHERITE_INGOT: 1500 }
+shop: # MATERIAL: price for 16
+  BREAD: 50
+  COOKED_BEEF: 90
+  OAK_LOG: 60
+  TORCH: 30
+  ARROW: 40
+  ENDER_PEARL: 800
+auction: { max-listings: 5, hours: 48 }
+kits:
+  starter: { cooldown-hours: 24, items: ["STONE_SWORD 1", "STONE_PICKAXE 1", "STONE_AXE 1", "BREAD 16"] }
+crates: # reward: "weight MATERIAL amount" or "weight money amount"
+  vote:
+    name: "&aVote Crate"
+    rewards: ["50 money 200", "30 IRON_INGOT 16", "15 DIAMOND 3", "5 money 2000"]
+  legendary:
+    name: "&6Legendary Crate"
+    rewards: ["40 DIAMOND 8", "30 money 3000", "20 ENCHANTED_GOLDEN_APPLE 2", "8 NETHERITE_INGOT 1", "2 ELYTRA 1"]
+setup:
+  run-once: true
+  commands: # run on first start only; delete any you don't want
+    - "difficulty normal"
+    - "gamerule players_sleeping_percentage 30"
+    - "gamerule mob_griefing false"
+downloads:
+  enabled: true
+  plugins: # Modrinth slug: plugin name
+    multiverse-core: Multiverse-Core
+    luckperms: LuckPerms
+resource-world: "resource" # made via Multiverse; "" to disable
